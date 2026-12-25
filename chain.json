@@ -26,7 +26,7 @@
  },
  "xrp-ledger": {
   "marker": null,
-  "misses": 1,
+  "misses": 0,
   "set": true
  }
 }
